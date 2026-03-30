@@ -1,0 +1,195 @@
+Model: Logistic Regression
+Accuracy:  0.4681
+Precision: 0.4882
+Recall:    0.4681
+F1-score:  0.4457
+Classification Report:
+                             precision    recall  f1-score   support
+
+            acknowledgement       0.00      0.00      0.00         2
+         bag_of_words_tfidf       1.00      1.00      1.00         1
+chatbots_virtual_assistants       0.00      0.00      0.00         2
+                 compliment       0.18      1.00      0.31         2
+         computer_vision_ai       0.00      0.00      0.00         2
+               education_ai       0.00      0.00      0.00         2
+                   farewell       0.50      0.50      0.50         2
+                 finance_ai       0.00      0.00      0.00         2
+                   greeting       0.00      0.00      0.00         2
+              healthcare_ai       0.00      0.00      0.00         2
+            language_models       0.25      1.00      0.40         1
+        machine_translation       0.00      0.00      0.00         2
+   named_entity_recognition       1.00      1.00      1.00         2
+          nlp_preprocessing       1.00      0.50      0.67         2
+                pos_tagging       1.00      1.00      1.00         2
+     recommendation_systems       0.00      0.00      0.00         2
+         sentiment_analysis       1.00      1.00      1.00         2
+         speech_recognition       1.00      1.00      1.00         2
+  stemming_vs_lemmatization       1.00      1.00      1.00         1
+        text_classification       1.00      0.50      0.67         2
+         text_summarization       1.00      0.50      0.67         2
+                     thanks       0.00      0.00      0.00         2
+               tokenization       1.00      1.00      1.00         2
+                what_is_nlp       0.67      1.00      0.80         2
+            word_embeddings       1.00      0.50      0.67         2
+
+                   accuracy                           0.47        47
+                  macro avg       0.50      0.50      0.47        47
+               weighted avg       0.49      0.47      0.45        47
+Confusion Matrix:
+[[0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0]
+ [0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0]
+ [0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0]
+ [0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0]
+ [0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1]]
+
+Model: Naive Bayes
+Accuracy:  0.4681
+Precision: 0.5014
+Recall:    0.4681
+F1-score:  0.4528
+Classification Report:
+                             precision    recall  f1-score   support
+
+            acknowledgement       0.18      1.00      0.31         2
+         bag_of_words_tfidf       1.00      1.00      1.00         1
+chatbots_virtual_assistants       0.00      0.00      0.00         2
+                 compliment       0.00      0.00      0.00         2
+         computer_vision_ai       0.00      0.00      0.00         2
+               education_ai       0.00      0.00      0.00         2
+                   farewell       0.50      0.50      0.50         2
+                 finance_ai       0.00      0.00      0.00         2
+                   greeting       0.00      0.00      0.00         2
+              healthcare_ai       0.00      0.00      0.00         2
+            language_models       0.20      1.00      0.33         1
+        machine_translation       0.00      0.00      0.00         2
+   named_entity_recognition       1.00      1.00      1.00         2
+          nlp_preprocessing       1.00      0.50      0.67         2
+                pos_tagging       1.00      1.00      1.00         2
+     recommendation_systems       0.00      0.00      0.00         2
+         sentiment_analysis       1.00      1.00      1.00         2
+         speech_recognition       1.00      1.00      1.00         2
+  stemming_vs_lemmatization       1.00      1.00      1.00         1
+        text_classification       1.00      0.50      0.67         2
+         text_summarization       1.00      0.50      0.67         2
+                     thanks       0.00      0.00      0.00         2
+               tokenization       1.00      1.00      1.00         2
+                what_is_nlp       1.00      1.00      1.00         2
+            word_embeddings       1.00      0.50      0.67         2
+
+                   accuracy                           0.47        47
+                  macro avg       0.52      0.50      0.47        47
+               weighted avg       0.50      0.47      0.45        47
+Confusion Matrix:
+[[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0]
+ [1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0]
+ [0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0]
+ [1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0]
+ [1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1]]
+
+Model: Linear SVM
+Accuracy:  0.5532
+Precision: 0.6131
+Recall:    0.5532
+F1-score:  0.5433
+Classification Report:
+                             precision    recall  f1-score   support
+
+            acknowledgement       0.00      0.00      0.00         2
+         bag_of_words_tfidf       1.00      1.00      1.00         1
+chatbots_virtual_assistants       0.33      0.50      0.40         2
+                 compliment       0.20      1.00      0.33         2
+         computer_vision_ai       0.00      0.00      0.00         2
+               education_ai       1.00      0.50      0.67         2
+                   farewell       0.50      0.50      0.50         2
+                 finance_ai       0.25      0.50      0.33         2
+                   greeting       0.00      0.00      0.00         2
+              healthcare_ai       0.00      0.00      0.00         2
+            language_models       0.25      1.00      0.40         1
+        machine_translation       0.00      0.00      0.00         2
+   named_entity_recognition       1.00      1.00      1.00         2
+          nlp_preprocessing       1.00      0.50      0.67         2
+                pos_tagging       1.00      1.00      1.00         2
+     recommendation_systems       1.00      0.50      0.67         2
+         sentiment_analysis       1.00      1.00      1.00         2
+         speech_recognition       1.00      1.00      1.00         2
+  stemming_vs_lemmatization       1.00      1.00      1.00         1
+        text_classification       1.00      0.50      0.67         2
+         text_summarization       1.00      0.50      0.67         2
+                     thanks       0.00      0.00      0.00         2
+               tokenization       1.00      1.00      1.00         2
+                what_is_nlp       1.00      1.00      1.00         2
+            word_embeddings       1.00      0.50      0.67         2
+
+                   accuracy                           0.55        47
+                  macro avg       0.62      0.58      0.56        47
+               weighted avg       0.61      0.55      0.54        47
+Confusion Matrix:
+[[0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0]
+ [0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0]
+ [0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0]
+ [0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0]
+ [0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1]]
+
+Best Model: Linear SVM
+Labels used for confusion matrices:
+acknowledgement, bag_of_words_tfidf, chatbots_virtual_assistants, compliment, computer_vision_ai, education_ai, farewell, finance_ai, greeting, healthcare_ai, language_models, machine_translation, named_entity_recognition, nlp_preprocessing, pos_tagging, recommendation_systems, sentiment_analysis, speech_recognition, stemming_vs_lemmatization, text_classification, text_summarization, thanks, tokenization, what_is_nlp, word_embeddings

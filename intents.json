@@ -1,0 +1,404 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Can you help me with NLP and AI?"
+      ],
+      "responses": [
+        "Hello! I can help you with NLP concepts and AI applications.",
+        "Hi there! Ask me about natural language processing or real-world AI use cases.",
+        "Hey! I am ready to answer questions about NLP and AI."
+      ]
+    },
+    {
+      "tag": "farewell",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Talk to you soon",
+        "I am leaving now",
+        "Thanks bye"
+      ],
+      "responses": [
+        "Goodbye! Keep exploring NLP and AI.",
+        "See you soon. Come back anytime with more AI questions.",
+        "Bye! Keep learning and building smart systems."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks a lot",
+        "That helps",
+        "I appreciate it",
+        "Thanks for the explanation",
+        "Much appreciated"
+      ],
+      "responses": [
+        "You are welcome!",
+        "Happy to help.",
+        "Anytime. Feel free to ask another NLP or AI question."
+      ]
+    },
+    {
+      "tag": "acknowledgement",
+      "patterns": [
+        "Okay",
+        "Ok",
+        "Good",
+        "Alright",
+        "Fine",
+        "Sounds good",
+        "That is clear",
+        "Understood"
+      ],
+      "responses": [
+        "Alright. Let me know if you want to ask anything else about NLP or AI."
+      ]
+    },
+    {
+      "tag": "compliment",
+      "patterns": [
+        "Good job",
+        "Well done",
+        "You are smart",
+        "Nice answer",
+        "Great work",
+        "You are helpful",
+        "Awesome bot",
+        "That was excellent"
+      ],
+      "responses": [
+        "Thank you for the kind words. I am glad I could help."
+      ]
+    },
+    {
+      "tag": "what_is_nlp",
+      "patterns": [
+        "What is NLP?",
+        "Explain natural language processing",
+        "Define NLP",
+        "What does NLP mean?",
+        "Tell me about NLP",
+        "What is natural language processing used for?"
+      ],
+      "responses": [
+        "NLP stands for natural language processing, a field of AI that helps computers understand, analyze, and generate human language.",
+        "Natural language processing combines linguistics and machine learning so systems can work with text and speech.",
+        "NLP is the branch of AI focused on how computers process human language."
+      ]
+    },
+    {
+      "tag": "nlp_preprocessing",
+      "patterns": [
+        "What is text preprocessing?",
+        "Explain NLP preprocessing",
+        "Why do we preprocess text?",
+        "What are common preprocessing steps in NLP?",
+        "Tell me about tokenization and stopwords",
+        "What happens before training an NLP model?"
+      ],
+      "responses": [
+        "NLP preprocessing usually includes lowercasing, tokenization, stopword removal, stemming or lemmatization, and cleaning noisy text.",
+        "We preprocess text to turn messy language into a cleaner form that machine learning models can use more effectively.",
+        "Common NLP preprocessing steps help reduce noise and make patterns in text easier to learn."
+      ]
+    },
+    {
+      "tag": "tokenization",
+      "patterns": [
+        "What is tokenization?",
+        "Explain tokenization in NLP",
+        "What are tokens in text processing?",
+        "Why is tokenization important?",
+        "How does tokenization work?",
+        "What is word tokenization?"
+      ],
+      "responses": [
+        "Tokenization is the process of splitting text into smaller units such as words, subwords, or sentences.",
+        "In NLP, tokens are the basic pieces of text that models analyze after a sentence is broken apart.",
+        "Tokenization matters because many NLP pipelines operate on tokens rather than raw text strings."
+      ]
+    },
+    {
+      "tag": "stemming_vs_lemmatization",
+      "patterns": [
+        "What is the difference between stemming and lemmatization?",
+        "Explain stemming vs lemmatization",
+        "Which is better stemming or lemmatization?",
+        "How are stemming and lemmatization different?",
+        "Tell me about stemming in NLP",
+        "What does lemmatization do?"
+      ],
+      "responses": [
+        "Stemming chops words to a rough root, while lemmatization reduces words to their correct dictionary form.",
+        "Lemmatization is usually more linguistically accurate, but stemming is faster and simpler.",
+        "For example, lemmatization may turn 'running' into 'run', while stemming may produce a cruder base form."
+      ]
+    },
+    {
+      "tag": "pos_tagging",
+      "patterns": [
+        "What is POS tagging?",
+        "Explain part of speech tagging",
+        "What does POS mean in NLP?",
+        "How does part of speech tagging help?",
+        "What is the use of POS tagging?",
+        "Tell me about grammatical tagging"
+      ],
+      "responses": [
+        "POS tagging assigns grammatical labels like noun, verb, or adjective to each word in a sentence.",
+        "Part of speech tagging helps NLP systems understand sentence structure and word roles.",
+        "It is useful in parsing, information extraction, and many language understanding tasks."
+      ]
+    },
+    {
+      "tag": "named_entity_recognition",
+      "patterns": [
+        "What is named entity recognition?",
+        "Explain NER",
+        "What does NER do?",
+        "How does entity recognition work?",
+        "What are named entities in NLP?",
+        "Why is NER useful?"
+      ],
+      "responses": [
+        "Named entity recognition identifies important names in text such as people, places, organizations, dates, and currencies.",
+        "NER helps extract structured information from unstructured text.",
+        "A named entity recognition system can label words like 'Google' as an organization or 'Paris' as a location."
+      ]
+    },
+    {
+      "tag": "sentiment_analysis",
+      "patterns": [
+        "What is sentiment analysis?",
+        "Explain sentiment analysis in NLP",
+        "How do we detect emotion in text?",
+        "What is opinion mining?",
+        "How does sentiment analysis work?",
+        "Why is sentiment analysis useful?"
+      ],
+      "responses": [
+        "Sentiment analysis classifies text as positive, negative, or neutral based on the opinion it expresses.",
+        "It is widely used to analyze reviews, feedback, and social media reactions.",
+        "Sentiment analysis helps organizations understand how people feel about products, services, or topics."
+      ]
+    },
+    {
+      "tag": "text_classification",
+      "patterns": [
+        "What is text classification?",
+        "Explain document classification",
+        "How do NLP models classify text?",
+        "What is intent classification?",
+        "Tell me about text categorization",
+        "How does spam detection work?"
+      ],
+      "responses": [
+        "Text classification assigns categories or labels to text, such as spam or not spam, sports or politics, or different chatbot intents.",
+        "It works by learning patterns from labeled examples and predicting the best class for new text.",
+        "Intent detection in chatbots is a common example of text classification."
+      ]
+    },
+    {
+      "tag": "bag_of_words_tfidf",
+      "patterns": [
+        "What is bag of words?",
+        "Explain TF IDF",
+        "What is the difference between bag of words and TF IDF?",
+        "How does TF IDF work?",
+        "Why use TF IDF in NLP?",
+        "Tell me about feature extraction for text"
+      ],
+      "responses": [
+        "Bag of words represents text by word counts, while TF-IDF gives more weight to informative words and less to very common ones.",
+        "TF-IDF stands for term frequency inverse document frequency and is a classic way to turn text into numeric features.",
+        "These methods help machine learning models work with text by converting language into vectors."
+      ]
+    },
+    {
+      "tag": "word_embeddings",
+      "patterns": [
+        "What are word embeddings?",
+        "Explain embeddings in NLP",
+        "What is Word2Vec?",
+        "How are embeddings different from TF IDF?",
+        "Why are embeddings useful?",
+        "Tell me about vector representations of words"
+      ],
+      "responses": [
+        "Word embeddings are dense numeric vectors that capture semantic meaning, so similar words get similar vector representations.",
+        "Unlike TF-IDF, embeddings can reflect relationships between words such as similarity and context.",
+        "Popular embedding methods include Word2Vec, GloVe, and contextual embeddings from transformer models."
+      ]
+    },
+    {
+      "tag": "language_models",
+      "patterns": [
+        "What is a language model?",
+        "Explain language models",
+        "How do language models work?",
+        "What do large language models do?",
+        "What is an LLM?",
+        "Tell me about predictive text models"
+      ],
+      "responses": [
+        "A language model predicts the next word or token based on previous context and learns patterns in language from large text data.",
+        "Large language models can generate text, answer questions, summarize information, and support chat systems.",
+        "Language models are central to many modern NLP applications because they capture statistical patterns of language."
+      ]
+    },
+    {
+      "tag": "chatbots_virtual_assistants",
+      "patterns": [
+        "How is AI used in chatbots?",
+        "What are virtual assistants?",
+        "Explain chatbot applications",
+        "How do AI assistants work?",
+        "What is the role of NLP in chatbots?",
+        "Give examples of conversational AI"
+      ],
+      "responses": [
+        "Chatbots and virtual assistants use NLP to understand user questions and generate helpful responses.",
+        "Conversational AI powers customer support bots, voice assistants, and automated help desks.",
+        "NLP helps chatbots detect intent, extract entities, and respond in a natural way."
+      ]
+    },
+    {
+      "tag": "machine_translation",
+      "patterns": [
+        "What is machine translation?",
+        "How does language translation use AI?",
+        "Explain machine translation in NLP",
+        "How do apps translate languages automatically?",
+        "What is automatic translation?",
+        "Tell me about translation systems"
+      ],
+      "responses": [
+        "Machine translation uses AI to automatically convert text or speech from one language into another.",
+        "Modern translation systems often use neural networks to capture meaning and context more effectively.",
+        "It is used in translation apps, multilingual websites, and cross-language communication tools."
+      ]
+    },
+    {
+      "tag": "text_summarization",
+      "patterns": [
+        "What is text summarization?",
+        "Explain automatic summarization",
+        "How does AI summarize articles?",
+        "What is document summarization?",
+        "How do summarization models work?",
+        "Why is text summarization useful?"
+      ],
+      "responses": [
+        "Text summarization creates a shorter version of a document while keeping the main ideas.",
+        "AI summarization is useful for news articles, research papers, meeting notes, and long reports.",
+        "Summarization models can be extractive, which pick key sentences, or abstractive, which generate new summary text."
+      ]
+    },
+    {
+      "tag": "speech_recognition",
+      "patterns": [
+        "What is speech recognition?",
+        "How does voice to text work?",
+        "Explain automatic speech recognition",
+        "What is ASR?",
+        "How do voice assistants understand speech?",
+        "Tell me about speech recognition in AI"
+      ],
+      "responses": [
+        "Speech recognition, also called ASR, converts spoken language into text.",
+        "It is used in dictation tools, voice assistants, call center transcription, and accessibility software.",
+        "Speech recognition combines audio processing with language modeling to identify spoken words."
+      ]
+    },
+    {
+      "tag": "recommendation_systems",
+      "patterns": [
+        "What are recommendation systems?",
+        "How does AI recommend movies or products?",
+        "Explain recommendation engines",
+        "What is a recommender system?",
+        "How do shopping apps suggest items?",
+        "Tell me about AI recommendations"
+      ],
+      "responses": [
+        "Recommendation systems suggest products, movies, music, or content based on user behavior and preferences.",
+        "They often use machine learning to find patterns in what similar users liked before.",
+        "Recommendation engines are common in e-commerce, streaming platforms, and social media feeds."
+      ]
+    },
+    {
+      "tag": "healthcare_ai",
+      "patterns": [
+        "How is AI used in healthcare?",
+        "Give examples of AI in medicine",
+        "What are healthcare AI applications?",
+        "How does AI help doctors?",
+        "Tell me about AI in hospitals",
+        "Can AI assist medical diagnosis?"
+      ],
+      "responses": [
+        "AI in healthcare can support diagnosis, medical image analysis, patient monitoring, and administrative automation.",
+        "Hospitals use AI for tasks such as risk prediction, scheduling, and analyzing scans.",
+        "AI can assist doctors by highlighting patterns in data, but human oversight is still very important."
+      ]
+    },
+    {
+      "tag": "education_ai",
+      "patterns": [
+        "How is AI used in education?",
+        "What are AI applications in learning?",
+        "How does AI help students and teachers?",
+        "Tell me about AI in education",
+        "What is intelligent tutoring?",
+        "Can AI personalize learning?"
+      ],
+      "responses": [
+        "AI in education can personalize learning, automate feedback, recommend resources, and support tutoring systems.",
+        "Educational AI tools can adapt difficulty levels based on a student's progress.",
+        "Teachers can use AI to save time on grading, content generation, and tracking student performance."
+      ]
+    },
+    {
+      "tag": "finance_ai",
+      "patterns": [
+        "How is AI used in finance?",
+        "Tell me about AI in banking",
+        "What are financial AI applications?",
+        "How do banks use AI?",
+        "Can AI detect fraud?",
+        "Examples of AI in finance"
+      ],
+      "responses": [
+        "AI in finance is used for fraud detection, risk analysis, algorithmic trading, customer support, and credit scoring.",
+        "Banks use AI to spot unusual transaction patterns and improve decision-making.",
+        "Fraud detection is a major finance application where AI helps identify suspicious behavior quickly."
+      ]
+    },
+    {
+      "tag": "computer_vision_ai",
+      "patterns": [
+        "What is computer vision?",
+        "How is AI used in image recognition?",
+        "Explain computer vision applications",
+        "What can AI do with images?",
+        "How do face recognition systems work?",
+        "Tell me about AI in visual tasks"
+      ],
+      "responses": [
+        "Computer vision is the AI field that enables systems to understand images and videos.",
+        "It is used in face recognition, medical imaging, self-driving cars, and quality inspection.",
+        "Computer vision models learn patterns such as shapes, textures, and objects from visual data."
+      ]
+    }
+  ]
+}
